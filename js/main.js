@@ -4,6 +4,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const noticias = {
         ultimas: [
             { 
+                id: 11, 
+                categoria: "Brasil | Tecnologia", 
+                titulo: "Agendamento online para salões e barbearias: como funciona o Agendame", 
+                resumo: "Cliente marca sozinho pelo link, 24 horas por dia, com lembretes pelo WhatsApp. Plataforma brasileira oferece 7 dias grátis sem cartão.", 
+                data: "16/12/2026", 
+                imagem: "img/noticias/agendame.svg", 
+                link: "noticias/brasil/agendame-agendamento-online-saloes-barbearias.html" 
+            },
+            { 
                 id: 4, 
                 categoria: "Sports", 
                 titulo: "Após goleada sobre o Panamá, Seleção comandada por Carlo Ancelotti faz ajustes finais contra a equipe de Mohamed Salah em Cleveland.", 
@@ -70,6 +79,15 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         ],
         brasil: [
+            { 
+                id: 12, 
+                categoria: "Brasil | Tecnologia", 
+                titulo: "Agendamento online para salões e barbearias: como funciona o Agendame", 
+                resumo: "Cliente marca sozinho pelo link, 24 horas por dia, com lembretes pelo WhatsApp. Plataforma brasileira oferece 7 dias grátis sem cartão.", 
+                data: "16/12/2026", 
+                imagem: "img/noticias/agendame.svg", 
+                link: "noticias/brasil/agendame-agendamento-online-saloes-barbearias.html" 
+            },
             { 
                 id: 8, 
                 categoria: "Brasil | Economia", 

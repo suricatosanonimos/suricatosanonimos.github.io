@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17102B"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="760" y="90" width="330" height="450" rx="36" fill="#ffffff"/>
+  <rect x="795" y="140" width="260" height="52" rx="14" fill="#EDE9FE"/>
+  <rect x="795" y="220" width="260" height="52" rx="14" fill="#CCFBF1"/>
+  <rect x="795" y="300" width="260" height="52" rx="14" fill="#EDE9FE"/>
+  <rect x="795" y="405" width="260" height="64" rx="32" fill="#00BFA6"/>
+  <text x="925" y="447" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">Agendar</text>
+  <text x="90" y="210" font-family="Arial,sans-serif" font-size="86" font-weight="bold" fill="#ffffff">Agendame</text>
+  <text x="92" y="285" font-family="Arial,sans-serif" font-size="38" fill="#DDD6FE">Agendamento online para</text>
+  <text x="92" y="338" font-family="Arial,sans-serif" font-size="38" fill="#DDD6FE">salões e barbearias</text>
+  <text x="92" y="430" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#5EEAD4">7 dias grátis • sem cartão</text>
+  <text x="92" y="500" font-family="Arial,sans-serif" font-size="28" fill="#ffffff">agendamebr.com.br</text>
+</svg>
