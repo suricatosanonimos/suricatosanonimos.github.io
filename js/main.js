@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 resumo: "Governo Kast anuncia medida dura contra imigração irregular, elevando prazo de detenção para 180 dias.", 
                 data: "04/06/2026", 
                 imagem: "img/noticias/pexels-daniel-cruz-170431136-13247360.jpg", 
-                link: "noticias/chile/noticia-imigracao-chile.html" 
+                link: "noticias/chile/luta-contra-imigracao.html" 
             },
             { 
                 id: 6, 
@@ -68,15 +68,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 imagem: "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/2026-06-03T193A153A45Z-91524621.jpg?crop=1px,0px,1023px,682px&w=880&ver=f7a8cf5b", 
                 link: "noticias/chile/noticia-chile-protesto.html" 
             },
-            { 
-                id: 7, 
-                categoria: "Chile | Economia", 
-                titulo: "Inflação no Chile registra queda pelo terceiro mês consecutivo", 
-                resumo: "Banco Central chileno comemora indicador abaixo das projeções de mercado, com alívio no custo de vida.", 
-                data: "02/06/2026", 
-                imagem: "https://placehold.co/600x400/2d2d2d/FFFFFF?text=Inflacion+Chile", 
-                link: "#" 
-            }
         ],
         brasil: [
             { 
@@ -88,43 +79,25 @@ document.addEventListener('DOMContentLoaded', () => {
                 imagem: "img/noticias/agendame.svg", 
                 link: "noticias/brasil/agendame-agendamento-online-saloes-barbearias.html" 
             },
-            { 
-                id: 8, 
-                categoria: "Brasil | Economia", 
-                titulo: "Comissão aprova reforma tributária com foco em simplificação e justiça fiscal", 
-                resumo: "Novo texto unifica impostos sobre consumo e tramita na Câmara dos Deputados com expectativa de votação ainda neste semestre.", 
-                data: "03/06/2026", 
-                imagem: "https://placehold.co/600x400/2d2d2d/FFFFFF?text=Reforma+Tributária", 
-                link: "#" 
-            },
-            { 
-                id: 9, 
-                categoria: "Brasil | Imigração", 
-                titulo: "Brasil amplia acolhida a venezuelanos e haitianos com novas vagas na região Norte", 
-                resumo: "Operação abrigo chega a 5 mil novas vagas para imigrantes em situação de vulnerabilidade na fronteira.", 
-                data: "01/06/2026", 
-                imagem: "https://placehold.co/600x400/2d2d2d/FFFFFF?text=Imigração+Brasil", 
-                link: "#" 
-            },
-            { 
-                id: 10, 
-                categoria: "Brasil | Economia", 
-                titulo: "Dólar cai a R$ 5,60 com expectativa de investimentos estrangeiros", 
-                resumo: "Bolsas sobem e analistas melhoram previsões para o PIB brasileiro após anúncios do governo.", 
-                data: "30/05/2026", 
-                imagem: "https://placehold.co/600x400/2d2d2d/FFFFFF?text=Câmbio", 
-                link: "#" 
+            {
+                id: 13,
+                categoria: "Brasil | Esportes",
+                titulo: "Último teste! Brasil enfrenta o Egito em amistoso nos EUA antes da estreia na Copa do Mundo 2026",
+                resumo: "Seleção comandada por Carlo Ancelotti faz ajustes finais contra a equipe de Mohamed Salah em Cleveland.",
+                data: "06/06/2026",
+                imagem: "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/treino_selecao_masculino_03062026_5c71824b8c.jpg",
+                link: "noticias/brasil/brasil-copa-01.html"
             }
+
         ]
     };
 
     // Mais Lidas (atualizado com notícias reais do portal)
     const maisLidas = [
+        "Agendamento online para salões e barbearias: como funciona o Agendame",
         "Chile amplia detenção de imigrantes ilegais de 5 para 180 dias",
         "Polícia chilena entra em confronto com estudantes em Santiago",
-        "Acordo Mercosul-UE é ratificado após anos de negociação",
-        "Brasil amplia acolhida a venezuelanos e haitianos",
-        "Reforma tributária: comissão aprova texto com simplificação"
+        "Último teste! Brasil enfrenta o Egito antes da estreia na Copa do Mundo 2026"
     ];
 
     // Função para criar card HTML
