@@ -3,17 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="Suricatos Anônimos - Notícias do Brasil, Chile e do mundo. Informação séria, organizada e profissional.">
-    <title>Suricatos Anônimos | Notícias do Brasil, Chile e Mundo</title>
+    <meta name="description" content="Suricatos Anônimos — De pé, vigiando a tecnologia pra você: IA, serviços web e as notícias que importam, sem ruído.">
+    <title>Suricatos Anônimos | Tecnologia, IA e serviços web</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/logo.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/logo.png">
-    <link rel="apple-touch-icon" href="assets/icons/logo.png">
-    <link rel="shortcut icon" href="assets/icons/logo.png">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+    <link rel="apple-touch-icon" href="assets/icons/logo.svg">
+    <link rel="shortcut icon" href="assets/icons/logo.svg">
 
     
     <script>
@@ -60,17 +59,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="header">
         <div class="container header-container">
             <div class="logo-area">
-                <a href="index.html" class="logo">Suricatos Anônimos</a>
-                <span class="slogan">Notícias do Brasil, Chile e do mundo.</span>
+                <a href="index.html" class="logo" style="display:flex;align-items:center;gap:10px"><img src="assets/icons/logo.svg" alt="Suricatos Anônimos" width="44" height="44" style="border-radius:50%">Suricatos Anônimos</a>
+                <span class="slogan">De pé, vigiando a tecnologia pra você.</span>
             </div>
             <nav class="main-nav">
                 <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
                 <ul class="nav-list" id="navList">
                     <li><a href="index.html">Início</a></li>
-                    <li><a href="noticias/brasil/index.html">Brasil</a></li>
-                   <li><a href="noticias/chile/index.html">Chile</a></li>
-                    <li><a href="noticias/economia/index.html">Economia</a></li>
-                    <li><a href="mundo.html">Mundo</a></li>
+                    <li><a href="tecnologia/index.html">Tecnologia</a></li>
+                    <li><a href="ia/index.html">IA</a></li>
+                    <li><a href="servicos-web/index.html">Serviços web</a></li>
+                    <li><a href="noticias/index.html">Notícias</a></li>
+                    <li><a href="arquivo.html">Arquivo</a></li>
                     <li><a href="contato.html">Contato</a></li>
                 </ul>
             </nav>
@@ -84,13 +84,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <section class="hero">
                 <div class="hero-card">
                     <div class="hero-image">
-                        <img src="https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/treino_selecao_masculino_03062026_5c71824b8c.jpg" alt="Brasil entra em capo para seu ultimo jogo amistoso.">
+                        <img src="img/noticias/agendame.svg" alt="Agendame: agendamento online para salões de beleza e barbearias">
                     </div>
                     <div class="hero-content">
-                        <span class="hero-category">🇧🇷 Destaque | Brasil</span>
-                        <h1 class="hero-title">Após goleada sobre o Panamá, Seleção comandada por Carlo Ancelotti faz ajustes finais contra a equipe de Mohamed Salah em Cleveland.</h1>
-                        <p class="hero-resume">entra em campo neste sábado, dia 6 de junho de 2026, para o seu último compromisso preparatório antes da tão esperada estreia na copa.</p>
-                        <a href="noticias/brasil/brasil-copa-01.html" class="btn-read-more">Ler mais →</a>
+                        <span class="hero-category">🌐 Destaque | Serviços web</span>
+                        <h1 class="hero-title">Agendamento online para salões e barbearias: como funciona o Agendame</h1>
+                        <p class="hero-resume">Cliente marca sozinho pelo link, 24 horas por dia, com lembretes pelo WhatsApp. Plataforma brasileira oferece 7 dias grátis sem cartão.</p>
+                        <a href="noticias/brasil/agendame-agendamento-online-saloes-barbearias.html" class="btn-read-more">Ler mais →</a>
                     </div>
                 </div>
             </section>
@@ -98,8 +98,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <!-- ÚLTIMAS NOTÍCIAS (GRID) -->
             <section class="section">
                 <div class="section-header">
-                    <h2 class="section-title">Últimas Notícias</h2>
-                    <a href="noticias/brasil/index.html" class="section-link">Ver todas →</a>
+                    <h2 class="section-title">📰 Últimas</h2>
+                    <a href="noticias/index.html" class="section-link">Ver todas →</a>
                 </div>
                 <div class="grid-cards" id="ultimasNoticiasGrid">
                     <!-- JS preenche dinamicamente -->
@@ -109,10 +109,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <!-- NOTÍCIAS DO CHILE -->
             <section class="section">
                 <div class="section-header">
-                    <h2 class="section-title">🇨🇱 Notícias do Chile</h2>
-                    <a href="noticias/chile/index.html" class="section-link">Mais do Chile →</a>
+                    <h2 class="section-title">🤖 Inteligência Artificial</h2>
+                    <a href="ia/index.html" class="section-link">Mais de IA →</a>
                 </div>
-                <div class="grid-cards" id="chileNoticiasGrid"></div>
+                <div class="grid-cards" id="iaGrid"></div>
             </section>
 
             <!-- NOTÍCIAS DO BRASIL + SIDEBAR LAYOUT (DOIS LADOS) -->
@@ -120,10 +120,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="content-main">
                     <section class="section">
                         <div class="section-header">
-                            <h2 class="section-title">🇧🇷 Notícias do Brasil</h2>
-                            <a href="noticias/brasil/index.html" class="section-link">Mais do Brasil →</a>
+                            <h2 class="section-title">🌐 Serviços web</h2>
+                            <a href="servicos-web/index.html" class="section-link">Mais serviços web →</a>
                         </div>
-                        <div class="grid-cards" id="brasilNoticiasGrid"></div>
+                        <div class="grid-cards" id="servicosGrid"></div>
                     </section>
                 </div>
 
@@ -139,9 +139,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="sidebar-widget">
                         <h3 class="widget-title">📂 Categorias</h3>
                         <ul class="categories-list">
-                            <li><a href="noticias/brasil/index.html">Brasil</a><span>2</span></li>
-                            <li><a href="noticias/chile/index.html">Chile</a><span>2</span></li>
-                            <li><a href="mundo.html">Mundo</a><span>1</span></li>
+                            <li><a href="tecnologia/index.html">Tecnologia</a><span>2</span></li>
+                            <li><a href="ia/index.html">IA</a><span>1</span></li>
+                            <li><a href="servicos-web/index.html">Serviços web</a><span>1</span></li>
+                            <li><a href="noticias/index.html">Notícias</a><span>2</span></li>
+                            <li><a href="arquivo.html">Arquivo (Brasil, Chile e Mundo)</a><span>4</span></li>
                         </ul>
                     </div>
 
@@ -162,7 +164,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <section class="newsletter">
                 <div class="newsletter-inner">
                     <h2 class="newsletter-title">📬 Newsletter Suricatos</h2>
-                    <p>Receba as principais notícias do Brasil, Chile e do mundo diretamente no seu e-mail.</p>
+                    <p>Receba o que importa de tecnologia, IA e serviços web diretamente no seu e-mail. Sem ruído.</p>
                     <form id="newsletterForm" class="newsletter-form">
                         <input type="email" id="newsletterEmail" placeholder="Seu melhor e-mail" required>
                         <button type="submit" class="btn-newsletter">Inscrever-se</button>
@@ -183,7 +185,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <a href="termos.html">Termos de Uso</a>
             </div>
             <div class="footer-copyright">
-                &copy; 2026 Suricatos Anônimos — Informação com seriedade e independência. Todos os direitos reservados.
+                &copy; 2026 Suricatos Anônimos — Tecnologia, IA e serviços web, sem ruído. Todos os direitos reservados.
             </div>
         </div>
     </footer>

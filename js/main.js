@@ -1,106 +1,30 @@
-// js/main.js
+// js/main.js — nova fase: tecnologia, IA e serviços web
 document.addEventListener('DOMContentLoaded', () => {
-    // ========== DADOS DAS NOTÍCIAS (atualizado com notícias reais) ==========
-    const noticias = {
-        ultimas: [
-            { 
-                id: 11, 
-                categoria: "Brasil | Tecnologia", 
-                titulo: "Agendamento online para salões e barbearias: como funciona o Agendame", 
-                resumo: "Cliente marca sozinho pelo link, 24 horas por dia, com lembretes pelo WhatsApp. Plataforma brasileira oferece 7 dias grátis sem cartão.", 
-                data: "16/12/2026", 
-                imagem: "img/noticias/agendame.svg", 
-                link: "noticias/brasil/agendame-agendamento-online-saloes-barbearias.html" 
-            },
-            { 
-                id: 4, 
-                categoria: "Sports", 
-                titulo: "Após goleada sobre o Panamá, Seleção comandada por Carlo Ancelotti faz ajustes finais contra a equipe de Mohamed Salah em Cleveland.", 
-                resumo: "entra em campo neste sábado, dia 6 de junho de 2026, para o seu último compromisso preparatório antes da tão esperada estreia na copa.", 
-                data: "06/06/2026", 
-                imagem: "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/treino_selecao_masculino_03062026_5c71824b8c.jpg", 
-                link: "noticias/brasil/brasil-copa-01.html" 
-            },
-            { 
-                id: 1, 
-                categoria: "Chile | Imigração", 
-                titulo: "Chile amplia detenção de imigrantes ilegais de 5 para 180 dias em nova investida do governo Kast", 
-                resumo: "Governo chileno anuncia reforma legislativa que prorroga prazo de detenção de imigrantes em situação irregular de 5 para 180 dias, em meio a protestos e críticas de direitos humanos.", 
-                data: "04/06/2026", 
-                imagem: "img/noticias/pexels-daniel-cruz-170431136-13247360.jpg", 
-                link: "noticias/chile/luta-contra-imigracao.html" 
-            },
-            { 
-                id: 2, 
-                categoria: "Chile | Política", 
-                titulo: "Polícia chilena entra em confronto com estudantes que protestam contra presidente", 
-                resumo: "Manifestação em Santiago contra cortes fiscais do governo de José Antonio Kast termina em confrontos com a polícia, gás lacrimogêneo e dezenas de detidos.", 
-                data: "03/06/2026", 
-                imagem: "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/2026-06-03T193A153A45Z-91524621.jpg?crop=1px,0px,1023px,682px&w=880&ver=f7a8cf5b", 
-                link: "noticias/chile/noticia-chile-protesto.html" 
-            },
-            { 
-                id: 3, 
-                categoria: "Mundo", 
-                titulo: "Kim Jong-un durante inspeção em instalação nuclear norte-coreana — KCNA / Suricatos Anônimos", 
-                resumo: "Os Estados Unidos, Japão e Coreia do Sul emitiram declarações conjuntas condenando o anúncio e pedindo o <strong>desmantelamento completo do programa nuclear</strong> de Pyongyang. O Conselho de Segurança da ONU deve se reunir nos próximos dias para discutir novas sanções contra o regime.", 
-                data: "02/06/2026", 
-                imagem: "https://s2-g1.glbimg.com/wKQtYUxj3UxOIY14h2Yji2K6Zx8=/0x0:4439x2959/600x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/T/ARQcA7RAeltp7AlrLa7Q/afp-20260604-b4xf9kf-v3-highres-topshotnkoreapolitics.jpg", 
-                link: "noticias/mundo/noticia-coreia-nuclear.html" 
-            },
-        ],
-        chile: [
-            { 
-                id: 5, 
-                categoria: "Chile | Imigração", 
-                titulo: "Chile amplia detenção de imigrantes ilegais de 5 para 180 dias", 
-                resumo: "Governo Kast anuncia medida dura contra imigração irregular, elevando prazo de detenção para 180 dias.", 
-                data: "04/06/2026", 
-                imagem: "img/noticias/pexels-daniel-cruz-170431136-13247360.jpg", 
-                link: "noticias/chile/luta-contra-imigracao.html" 
-            },
-            { 
-                id: 6, 
-                categoria: "Chile | Política", 
-                titulo: "Polícia entra em confronto com estudantes em protesto contra cortes fiscais", 
-                resumo: "Manifestantes enfrentam gás lacrimogêneo e jatos d'água em Santiago durante ato contra governo Kast.", 
-                data: "03/06/2026", 
-                imagem: "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/06/2026-06-03T193A153A45Z-91524621.jpg?crop=1px,0px,1023px,682px&w=880&ver=f7a8cf5b", 
-                link: "noticias/chile/noticia-chile-protesto.html" 
-            },
-        ],
-        brasil: [
-            { 
-                id: 12, 
-                categoria: "Brasil | Tecnologia", 
-                titulo: "Agendamento online para salões e barbearias: como funciona o Agendame", 
-                resumo: "Cliente marca sozinho pelo link, 24 horas por dia, com lembretes pelo WhatsApp. Plataforma brasileira oferece 7 dias grátis sem cartão.", 
-                data: "16/12/2026", 
-                imagem: "img/noticias/agendame.svg", 
-                link: "noticias/brasil/agendame-agendamento-online-saloes-barbearias.html" 
-            },
-            {
-                id: 13,
-                categoria: "Brasil | Esportes",
-                titulo: "Último teste! Brasil enfrenta o Egito em amistoso nos EUA antes da estreia na Copa do Mundo 2026",
-                resumo: "Seleção comandada por Carlo Ancelotti faz ajustes finais contra a equipe de Mohamed Salah em Cleveland.",
-                data: "06/06/2026",
-                imagem: "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/treino_selecao_masculino_03062026_5c71824b8c.jpg",
-                link: "noticias/brasil/brasil-copa-01.html"
-            }
-
-        ]
+    const ia = {
+        categoria: "IA | Pequenos negócios",
+        titulo: "IA gratuita para pequenos negócios: por onde começar sem gastar nada",
+        resumo: "ChatGPT, Gemini, Claude e Copilot têm planos gratuitos que já resolvem texto, atendimento e organização. Veja o que cada um faz e onde estão os limites.",
+        data: "22/12/2026",
+        imagem: "img/noticias/ia-gratuita-pequenos-negocios.svg",
+        link: "ia/ferramentas-ia-gratuitas-pequenos-negocios.html"
     };
-
-    // Mais Lidas (atualizado com notícias reais do portal)
+    const agendame = {
+        categoria: "Serviços web | Pequenos negócios",
+        titulo: "Agendamento online para salões e barbearias: como funciona o Agendame",
+        resumo: "Cliente marca sozinho pelo link, 24 horas por dia, com lembretes pelo WhatsApp. Plataforma brasileira oferece 7 dias grátis sem cartão.",
+        data: "16/12/2026",
+        imagem: "img/noticias/agendame.svg",
+        link: "noticias/brasil/agendame-agendamento-online-saloes-barbearias.html"
+    };
+    const noticias = {
+        ultimas: [ia, agendame],
+        ia: [ia],
+        servicos: [agendame]
+    };
     const maisLidas = [
-        "Agendamento online para salões e barbearias: como funciona o Agendame",
-        "Chile amplia detenção de imigrantes ilegais de 5 para 180 dias",
-        "Polícia chilena entra em confronto com estudantes em Santiago",
-        "Último teste! Brasil enfrenta o Egito antes da estreia na Copa do Mundo 2026"
+        { titulo: ia.titulo, link: ia.link },
+        { titulo: agendame.titulo, link: agendame.link }
     ];
-
-    // Função para criar card HTML
     function criarCard(noticia) {
         return `
             <article class="card">
@@ -116,42 +40,25 @@ document.addEventListener('DOMContentLoaded', () => {
             </article>
         `;
     }
-
     function renderizarGrid(containerId, arrayNoticias) {
         const container = document.getElementById(containerId);
-        if (container) {
-            container.innerHTML = arrayNoticias.map(noticia => criarCard(noticia)).join('');
-        }
+        if (container) container.innerHTML = arrayNoticias.map(criarCard).join('');
     }
-
-    // Renderizar Últimas, Chile e Brasil
     renderizarGrid('ultimasNoticiasGrid', noticias.ultimas);
-    renderizarGrid('chileNoticiasGrid', noticias.chile);
-    renderizarGrid('brasilNoticiasGrid', noticias.brasil);
-
-    // Preencher mais lidas no sidebar
+    renderizarGrid('iaGrid', noticias.ia);
+    renderizarGrid('servicosGrid', noticias.servicos);
     const maisLidasList = document.getElementById('maisLidasList');
     if (maisLidasList) {
-        maisLidasList.innerHTML = maisLidas.map((item, index) => `<li><a href="#">📌 ${index + 1}. ${item}</a></li>`).join('');
+        maisLidasList.innerHTML = maisLidas.map((item, i) =>
+            `<li><a href="${item.link}">📌 ${i + 1}. ${item.titulo}</a></li>`).join('');
     }
-
-    // Menu Mobile Toggle
     const menuToggle = document.getElementById('menuToggle');
     const navList = document.getElementById('navList');
     if (menuToggle && navList) {
-        menuToggle.addEventListener('click', () => {
-            navList.classList.toggle('active');
-        });
-        // Fechar menu ao clicar em link
-        const navLinks = navList.querySelectorAll('a');
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                navList.classList.remove('active');
-            });
-        });
+        menuToggle.addEventListener('click', () => navList.classList.toggle('active'));
+        navList.querySelectorAll('a').forEach(link =>
+            link.addEventListener('click', () => navList.classList.remove('active')));
     }
-
-    // Newsletter (simulação de inscrição)
     const newsletterForm = document.getElementById('newsletterForm');
     const feedbackSpan = document.getElementById('formFeedback');
     if (newsletterForm) {
@@ -163,26 +70,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 feedbackSpan.textContent = '✅ Inscrição confirmada! Você receberá nossas atualizações.';
                 feedbackSpan.style.color = '#008A2E';
                 emailInput.value = '';
-                setTimeout(() => { feedbackSpan.textContent = ''; }, 4000);
             } else {
                 feedbackSpan.textContent = '⚠️ Por favor, insira um e-mail válido.';
                 feedbackSpan.style.color = '#B33';
-                setTimeout(() => { feedbackSpan.textContent = ''; }, 3000);
             }
+            setTimeout(() => { feedbackSpan.textContent = ''; }, 4000);
         });
     }
-
-    // Efeito smooth para links internos (caso exista)
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            const targetId = this.getAttribute('href');
-            if (targetId !== "#" && targetId !== "#") {
-                const targetElem = document.querySelector(targetId);
-                if (targetElem) {
-                    e.preventDefault();
-                    targetElem.scrollIntoView({ behavior: 'smooth' });
-                }
-            }
-        });
-    });
 });

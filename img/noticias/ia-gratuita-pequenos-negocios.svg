@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#17102B"/>
+<circle cx="980" cy="120" r="260" fill="#F59E0B" opacity="0.18"/>
+<circle cx="140" cy="580" r="200" fill="#00BFA6" opacity="0.15"/>
+<text x="70" y="150" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#F59E0B">INTELIGÊNCIA ARTIFICIAL</text>
+<text x="70" y="245" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">IA gratuita para</text>
+<text x="70" y="330" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#FFFFFF">pequenos negócios</text>
+<text x="70" y="410" font-family="Arial, sans-serif" font-size="34" fill="#EDE9FE">ChatGPT · Gemini · Claude · Copilot</text>
+<rect x="70" y="470" width="430" height="64" rx="32" fill="#F59E0B"/>
+<text x="105" y="512" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#17102B">Sem gastar nada pra começar</text>
+<text x="70" y="620" font-family="Arial, sans-serif" font-size="26" fill="#A5B4FC">Suricatos Anônimos — de pé, vigiando a tecnologia pra você</text>
+</svg>
